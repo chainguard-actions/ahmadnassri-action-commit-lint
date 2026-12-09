@@ -20,4 +20,4 @@ outputs:
 
 runs:
   using: docker
-  image: docker://ghcr.io/ahmadnassri/action-commit-lint@sha256:e8745addfb180f32cd7a8eeb54c642d563cb6d6f42d4b7231ceb84625477212f # 2.1.15
+  image: docker://ghcr.io/ahmadnassri/action-commit-lint:2.1.15@sha256:e8745addfb180f32cd7a8eeb54c642d563cb6d6f42d4b7231ceb84625477212f
